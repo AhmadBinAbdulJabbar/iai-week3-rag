@@ -1,0 +1,8 @@
+# Week 3 · Retrieval-Augmented Generation — iai-week3 env
+# conda create -n iai-week3 python=3.12 && conda activate iai-week3
+# pip install -r requirements.txt && python prep_week3.py
+numpy
+sentence-transformers>=3.0     # pulls torch + transformers; MiniLM embedder + ms-marco reranker
+tiktoken                       # the --price demo counts real tokens
+anthropic                      # OPTIONAL: live grounded answers when a key is set
+gradio                         # lab stretch: the assistant behind a URL

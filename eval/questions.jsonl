@@ -1,0 +1,40 @@
+{"q": "Isolation procedure - kiln ID fan bearing inspection?", "gold": "SOP-KILN-012", "type": "direct"}
+{"q": "What is the lubrication interval for the girth gear?", "gold": "LUB-602", "type": "direct"}
+{"q": "banging noises from the preheater tower while the kiln warms up", "gold": "PH-203", "type": "paraphrase"}
+{"q": "OIL-VG68-209 change interval", "gold": "LUB-604", "type": "keyword"}
+{"q": "sight glass level check fan stopped or running which is correct", "gold": "LUB-604", "type": "paraphrase"}
+{"q": "the kiln was parked hot and now the shell seems bent - what happened?", "gold": "KILN-107", "type": "paraphrase"}
+{"q": "oil in the support roller housing has gone milky white - what does it mean?", "gold": "LUB-603", "type": "paraphrase"}
+{"q": "ALM-2214 first response", "gold": "ALM-702", "type": "keyword"}
+{"q": "CB-K12 racking rules", "gold": "SOP-EL-009", "type": "keyword"}
+{"q": "LS-CLOSED limit switch check GD-104", "gold": "FAN-304", "type": "keyword"}
+{"q": "ISO 4406 17/15/12 which system", "gold": "CC-403", "type": "keyword"}
+{"q": "pack size FIL-BAG-160", "gold": "BH-306", "type": "keyword"}
+{"q": "why does kiln torque go up after rain", "gold": "ALM-705", "type": "paraphrase"}
+{"q": "which grease gun colour is used for the cooler high temperature points?", "gold": "LUB-607", "type": "paraphrase"}
+{"q": "can we top up the girth gear spray system with normal EP2 grease if KG-320 runs out?", "gold": "LUB-602", "also_ok": ["LUB-607"], "type": "paraphrase"}
+{"q": "maximum shell temperature before we must stop the kiln", "gold": "KILN-102", "type": "direct"}
+{"q": "root clearance spec for the girth gear pinion mesh", "gold": "KILN-104", "also_ok": ["KILN-105"], "type": "direct"}
+{"q": "kiln stopped hot - how long can it stay still before we must turn it", "gold": "KILN-107", "type": "direct"}
+{"q": "CO alarm at the tower - can we open the poke holes to clear a blockage?", "gold": "ALM-703", "also_ok": ["PH-202"], "type": "paraphrase"}
+{"q": "cyclone blocked - how do we clear it safely", "gold": "PH-202", "type": "direct"}
+{"q": "what temperature opens the emergency water spray automatically", "gold": "PH-207", "type": "direct"}
+{"q": "sliding support bolts fully torqued - is that correct?", "gold": "PH-206", "also_ok": ["PH-203"], "type": "paraphrase"}
+{"q": "fan is windmilling after shutdown - why and what stops it", "gold": "FAN-304", "also_ok": ["FAN-302", "SOP-KILN-012"], "type": "paraphrase"}
+{"q": "bearing temp rising 2 degrees every 10 minutes on the ID fan - what do we do", "gold": "ALM-702", "also_ok": ["FAN-302"], "type": "paraphrase"}
+{"q": "impeller cleaning - can I use a steel chisel to knock buildup off the blades?", "gold": "FAN-303", "type": "direct"}
+{"q": "how many bags in the baghouse and what size", "gold": "BH-305", "type": "direct"}
+{"q": "compartment delta P keeps climbing even though pulsing is working - what is wrong", "gold": "ALM-704", "also_ok": ["BH-308"], "type": "paraphrase"}
+{"q": "opacity spike during one compartment's cleaning cycle - what does it tell us", "gold": "BH-306", "type": "paraphrase"}
+{"q": "red hot clinker stream running along one side of the grate", "gold": "CC-406", "type": "paraphrase"}
+{"q": "grate plate slot width replacement limit", "gold": "CC-402", "type": "direct"}
+{"q": "mill vibration alarm - check process first or mechanical first?", "gold": "RM-504", "type": "direct"}
+{"q": "coked water lance dripping instead of spraying - what problems does it cause", "gold": "RM-507", "type": "paraphrase"}
+{"q": "raw mill gearbox - mill won't start, oil pressure shows 1.9 bar", "gold": "RM-503", "type": "paraphrase"}
+{"q": "kis SOP ke mutabiq raw mill ke andar entry hoti hai?", "gold": "SOP-RM-004", "type": "roman-urdu"}
+{"q": "girth gear ki grease kitne ghante baad service hoti hai?", "gold": "LUB-602", "type": "roman-urdu"}
+{"q": "How do I reset the packing plant robot?", "gold": null, "type": "negative"}
+{"q": "leave policy for maintenance technicians", "gold": null, "type": "negative"}
+{"q": "how to calibrate the free-lime analyser in the lab", "gold": null, "type": "negative"}
+{"q": "what is the wifi password for the control room", "gold": null, "type": "negative"}
+{"q": "who approves overtime for the shift fitters", "gold": null, "type": "negative"}

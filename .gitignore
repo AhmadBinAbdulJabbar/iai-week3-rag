@@ -1,0 +1,16 @@
+# Environments and caches — never committed
+.venv/
+__pycache__/
+*.pyc
+
+# Pre-pulled model weights (645 MB; GitHub rejects files over 100 MB).
+# Regenerate with: python prep_week3.py
+models/
+
+# macOS
+.DS_Store
+
+# Generated indexes — rebuilt by prep_week3.py / 04_scoreboard.py.
+# The scoreboards themselves ARE committed: they are the submission.
+out/index_*.npz
+out/chunks_*.json

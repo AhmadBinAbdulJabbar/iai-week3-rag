@@ -1,0 +1,13 @@
+{"q": "What is the minimum attendance required to appear in the End Semester Examination of a face-to-face lab course?", "gold": "ACAD-123", "type": "direct"}
+{"q": "minimum CGPA required for the award of a gold medal", "gold": "DOCS-408", "also_ok": ["PROG-202", "PROG-206"], "type": "direct"}
+{"q": "my father passed away and I could not sit one of my papers - do I have to pay again to take it?", "gold": "EXAM-310", "type": "paraphrase"}
+{"q": "the marks on one of my answers were never added up - can I get the paper looked at again, and how long do I have?", "gold": "DOCS-405", "type": "paraphrase"}
+{"q": "I want to stop studying for one term because of illness - what happens to the fee I already paid?", "gold": "ACAD-112", "type": "paraphrase"}
+{"q": "I am a blind student and need a writer and extra time in the exam - who has to approve that?", "gold": "DSA-710", "also_ok": ["DSA-707"], "type": "paraphrase"}
+{"q": "Annexure-G proforma change of research supervisor", "gold": "PROG-212", "type": "keyword"}
+{"q": "one-half 50% limit credit hours transfer from another university", "gold": "ADM-520", "also_ok": ["REG-801"], "type": "keyword"}
+{"q": "admission cancel kis surat mein hoti hai?", "gold": "ADM-530", "type": "roman-urdu"}
+{"q": "jurmana jama karane ki muddat kitne din hai?", "gold": "DISC-609", "type": "roman-urdu"}
+{"q": "How do I install the VU LMS mobile app on my phone?", "gold": "", "type": "out-of-corpus"}
+{"q": "What is the semester fee in rupees for the BS Computer Science program?", "gold": "", "type": "out-of-corpus"}
+{"q": "What internet speed and laptop specification do I need for online classes?", "gold": "", "type": "out-of-corpus"}

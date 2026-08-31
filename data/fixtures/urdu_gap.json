@@ -1,0 +1,10 @@
+{
+ "date": "2026-08-25",
+ "model": "intfloat/multilingual-e5-small",
+ "multilingual_baseline": 0.9,
+ "multilingual_scores": [
+  0.859,
+  0.826,
+  0.84
+ ]
+}
